@@ -47,7 +47,7 @@ public class EcsStack : Stack
             new ApplicationLoadBalancedFargateServiceProps
             {
                 Cluster = cluster,
-                CircuitBreaker = new DeploymentCircuitBreaker { Rollback = true },
+                CircuitBreaker = new DeploymentCircuitBreaker { Enable = true, Rollback = true },
                 DesiredCount = 2,
                 Cpu = 1024,
                 MemoryLimitMiB = 2048,
